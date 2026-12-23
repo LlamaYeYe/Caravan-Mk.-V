@@ -1,0 +1,3 @@
+function w(x){let z;if(x){z=b===0?6:b===1?j()?1:4:b===2?2:1;e+=x>0?1:-1;if(e<0)e=z-1;if(e>=z)e=0;ps(0);if(z>1)r();return;}if(!(b===2&&e===0||b===0&&e===3))ps(1);if(b===0){if(e===0){b=1;e=0;}else if(e===1){u('TUT.JS','LOADING TUTORIAL...');return;}else if(e===2){b=4;e=0;}else if(e===3){ld('VOL.JS');return;}else if(e===4)cmToggle();else{bye();return;}}else if(b===1){if(j()){b=5;e=0;}else if(e===0)ante=Math.min(50,g());else if(e===1){if(ante>=g())ante=10;else ante=Math.min(ante+10,g());}else if(e===2){if(ante<10||ante>g()){r();return;}b=2;e=0;}else{b=0;e=0;}}else if(b===5){funds=oppFunds=500;ante=Math.min(50,g());b=1;e=0;}else if(b===2){if(e===0){v();return;}b=1;e=2;}else{b=0;e=2;}r();}
+r();
+({k:w,rm:function(){}});

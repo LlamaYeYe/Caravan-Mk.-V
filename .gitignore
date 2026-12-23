@@ -1,0 +1,8 @@
+# Files the game or the Pip-Boy can leave behind: never commit them
+*.LOG
+*.log
+*.BAK
+*.TRY
+CARAVAN_SFX_PLAY.WAV
+COLOR.CFG
+CUI.TXT

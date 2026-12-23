@@ -1,0 +1,14 @@
+function aQ(){z=[ax(0),ax(1)];for(let a6=0;a6<8;a6++){ay(z[0]);ay(z[1]);}B=C=F=G=H=I=J=0;K=-1;M=N=O=0;L='OPENING - YOUR TURN';aO();aC();P=1;}
+function aR(a6){const a7=aA();N++;if(a7){aU(a7);aF(a6);return;}M=1;L=ap(z[1])?opp+' OPENING':opp+'\'S TURN';F=0;aO();aF(a6);R=setTimeout(aT,1500+ad()%1501);}
+function aS(){R=0;if(O||Q)return;M=0;L=ap(z[0])?'OPENING - YOUR TURN':'YOUR TURN';aK();aL();fl();}
+function aT(){const a6=z[1],a7=ap(a6),a8=aB();let a9=0,ba,bb,bc,bd,be;R=0;if(O||Q)return;if(a8<=-2){bc=-a8-2;if(bc>=0&&bc<3&&a6.c[bc].length){while(a6.c[bc].length)a6.c[bc].pop();a6.d[bc]=0;L=opp+' DISBANDED';}else{if(a6.h.length)a6.h.splice(0,1);ay(a6);L=opp+' DISCARDED';}a9=1;}else if(a8<0||!a6.h.length){if(a6.h.length)a6.h.splice(0,1);ay(a6);L=opp+' DISCARDED';a9=1;}else{bb=a8>>13;bc=a8>>10&3;bd=a8>>12&1;be=(a8&1023)-1;if(ae(a6.h[bb]))ar(a6,bc,a6.h[bb]);else av(bd?0:1,bc,be,a6.h[bb]);a6.h.splice(bb,1);if(!a7)ay(a6);L=opp+' PLAYED';}N++;ba=aA();if(ba){aU(ba);aF(a9);return;}M=1;aO();aF(a9);R=setTimeout(aS,1500+ad()%1501);}
+function aU(a6){O=1;M=0;U=a6;L=a6==='PLAYER'?'YOU WIN':a6==='CPU'?opp+' WINS':'DRAW';F=0;aO();S=setTimeout(aV,450);}
+function aV(){let a6;S=0;T=0;if(U==='PLAYER'){T=ante;funds+=ante;oppFunds-=ante;if(oppFunds<0)oppFunds=0;}else if(U==='CPU'){T=-ante;funds-=ante;if(funds<0)funds=0;oppFunds+=ante;}a6=funds<oppFunds?funds:oppFunds;if(funds<10||a6<10)ante=0;else if(ante>a6)ante=a6;aG();P=0;ld('RES.JS',{o:U,d:T});}
+function aW(a6){aP(a6,1);}
+function aX(a6){F=a6;G=0;ps(1,1);aO();}
+function aY(){F=1;G=0;C=0;J=0;K=-1;L='YOUR TURN';aO();}
+function aZ(a6,a7,a8){let a9=a7;while(a9>=0&&a9<3&&!aq(z[0],a9,a6))a9+=a8;return a9;}
+function a_(a6){let a7=0;for(let a8=0;a8<3;a8++)a7+=ak(z[a6].c[a8]);return a7;}
+function a$(){const a6=z[H?1:0].c;let a7=J;K=-1;for(let a8=0;a8<3;a8++){const a9=ak(a6[a8]);if(a7<a9){I=a8;K=al(a6[a8],a7);return;}a7-=a9;}}
+function a0(a6){z[0].h.splice(B,1);if(a6)ay(z[0]);if(B>=z[0].h.length)B=Math.max(0,z[0].h.length-1);}
+0;

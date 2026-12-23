@@ -1,0 +1,5 @@
+function c(){let h=0,j,k,m,n,o=116;for(m=0;m<b;m++)h=a.indexOf('~',h)+1;j=a.indexOf('~',h);k=a.substring(h,j<0?a.length:j);m=k.indexOf('^');hd('CARAVAN','TUTORIAL');for(n=0;n<18;n++)fb(24+n*20,54,24+n*20+14,58,n===b?3:n<b?2:1);tx(k.substring(0,m),200,80,23,2,0);rl(28,372,98,3);k.substring(m+1).split('|').forEach(function(q){tx(q,36,o,16,2,-1);o+=28;});rl(28,372,232,3);tx(b===17?'LEFT PRESS: RETURN     TURN: REVIEW':'LEFT PRESS: CONTINUE     TURN: REVIEW',200,256,16,2,0);fl();}
+function f(h){b+=h>0?1:-1;if(b<0)b=17;if(b>17)b=0;ps(0);c();}
+function g(h){if(h){f(h);return;}ps(1);if(b===17){ld('MENU.JS',{e:1});return;}b++;c();}
+c();
+({k:g,rm:function(){}});
